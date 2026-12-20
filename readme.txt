@@ -4,7 +4,7 @@ Institution: Technological University of the Philippines - Manila
 Repository: https://github.com/sonictoomyou/Activity-4
 
 RESEARCH PAPER TITLE
-Version Control and Collaborative Software Development: A Study on the Use of Git and GitHub among Computer Studies Students
+Second Daze Apparel
 
 GROUP MEMBERS AND TASK ASSIGNMENTS
 1. Elijah Clark Refuncion (GitHub: sonictoomyou) - Project Lead / Repo Owner: repository setup, Git workflow coordination, merging, and conflict resolution
